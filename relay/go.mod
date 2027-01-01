@@ -5,8 +5,8 @@ go 1.26.4
 require (
 	github.com/caddyserver/certmagic v0.25.6
 	github.com/hashicorp/yamux v0.1.2
-	github.com/mholt/acmez/v3 v3.1.7
-	github.com/miekg/dns v1.1.73
+	github.com/mholt/acmez/v3 v3.2.0
+	github.com/miekg/dns v1.1.74
 	go.uber.org/zap v1.28.0
 	golang.org/x/crypto v0.62.0
 )
